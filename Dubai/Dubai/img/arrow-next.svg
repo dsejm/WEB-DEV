@@ -1,0 +1,16 @@
+<svg width="50.000000" height="50.000000" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<clipPath id="clip9_54">
+			<rect id="arrow-down-sign-to-navigate (5) 17" rx="0.000000" width="9.000000" height="9.000000" transform="translate(21.500000 30.500000) rotate(90.000008)" fill="white" fill-opacity="0"/>
+		</clipPath>
+	</defs>
+	<rect id="Rectangle 80" rx="25.000000" width="50.000000" height="50.000000" transform="matrix(-1 0 0 1 50 0)" fill="#FFFFFF" fill-opacity="0"/>
+	<rect id="Rectangle 80" rx="24.500000" width="49.000000" height="49.000000" transform="matrix(-1 0 0 1 50 0)" stroke="#000000" stroke-opacity="1.000000" stroke-width="1.000000"/>
+	<rect id="arrow-down-sign-to-navigate (5) 17" rx="0.000000" width="9.000000" height="9.000000" transform="translate(21.500000 30.500000) rotate(90.000008)" fill="#FFFFFF" fill-opacity="1.000000"/>
+	<g clip-path="url(#clip9_54)">
+		<path id="Vector" d="M28.84 25C28.84 25.17 28.78 25.35 28.64 25.49L24.34 29.79C24.07 30.06 23.62 30.06 23.35 29.79C23.08 29.52 23.08 29.07 23.35 28.8L27.16 25L23.35 21.19C23.08 20.92 23.08 20.47 23.35 20.2C23.62 19.93 24.07 19.93 24.34 20.2L28.64 24.5C28.78 24.64 28.84 24.82 28.84 25Z" fill="#000000" fill-opacity="1.000000" fill-rule="nonzero"/>
+	</g>
+</svg>
