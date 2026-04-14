@@ -1,0 +1,131 @@
+.group-6 {
+   width: 1180px;
+   height: 640px;
+   margin: 120px, 360;
+}
+
+.text-pricing {
+   font-family: "Jost-SemiBold", Helvetica;
+   font-weight: 600;
+   color: #141024;
+   font-size: 50px;
+   line-height: 80.0px;
+   white-space: nowrap;
+   margin-bottom: 60px;
+}
+
+.pricing-card {
+   width: 100%;
+   display: flex;
+   column-gap: 40px;
+}
+
+.unsplash-VSMY-card-flexbox {
+   padding: 40px;
+   display: flex;
+   flex-direction: column;
+   height: 460px;
+   border: 1px solid;
+   border-color: #14102433;
+   width: 360px;
+   border-radius: 20px;
+   top: 140px;
+   left: 0;
+   width: 360px;
+   height: 460px;
+   bottom: 40px;
+}
+
+.unsplash-VSMY-card {
+   color: #141024;
+}
+
+.pricing-card-title {
+   font-family: "Jost-SemiBold", Helvetica;
+   font-weight: 600;
+   font-size: 30px;
+   height: 48px;
+   text-align: center;
+}
+
+.pricing-card-value {
+   font-family: "Jost-SemiBold", Helvetica;
+   font-weight: 600;
+   font-size: 50px;
+   height: 80px;
+   text-align: center;
+}
+
+.pricing-card-description {
+   font-family: "Jost-SemiBold", Helvetica;
+   font-weight: 400;
+   font-size: 18px;
+   height: auto;
+   text-align: center;
+}
+
+.unsplash-VSMY-button {
+   display: flex;
+}
+
+.unsplash-VSMY-card:hover {
+   height: 500px;
+   background-color: #141024;
+   color: #ffffff;
+}
+
+.frame-2 {
+   display: flex;
+   width: 280px;
+   padding: 25px 54px;
+   background-color: #d52027;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: background-color 0.3s ease, transform 0.2s ease;
+   text-decoration: none;
+}
+
+.frame-3 {
+   display: flex;
+   width: 280px;
+   padding: 25px 54px;
+   background-color: #d52027;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: background-color 0.3s ease, transform 0.2s ease;
+   text-decoration: none;
+}
+
+.frame-4 {
+   display: flex;
+   width: 280px;
+   padding: 25px 54px;
+   background-color: #d52027;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: background-color 0.3s ease, transform 0.2s ease;
+   text-decoration: none;
+}
+
+.text-wrapper-52 {
+   position: relative;
+   width: fit-content;
+   margin-top: -1.00px;
+   font-family: "Jost-Regular", Helvetica;
+   font-weight: 400;
+   color: #ffffff;
+   font-size: 18px;
+   text-align: center;
+   letter-spacing: 0;
+   line-height: 28.8px;
+   white-space: nowrap;
+}

@@ -1,0 +1,773 @@
+/* Основные стили и сброс наследования */
+.container {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Общие стили для секций */
+.section {
+    padding: 0 20px;
+    margin-bottom: 100px;
+}
+
+.section-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bg-light {
+    background-color: #f8f8f8;
+    padding: 100px 0;
+}
+
+.section-title {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #141024;
+    font-size: 50px;
+    line-height: 80px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* Шапка */
+.header {
+    background: linear-gradient(0deg, rgba(20, 16, 36, 1) 0%, rgba(20, 16, 36, 1) 100%);
+    color: #ffffff;
+    height: 1080px;
+}
+
+.header-container {
+    padding-top: 30px;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    font-family: "Jost-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 48px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 32px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #d52027;
+}
+
+.phone-link {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 48px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.phone-link:hover {
+    color: #d52027;
+}
+
+/* Герой секция */
+.hero {
+    margin-left: 380px;
+    max-width: 1327px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 44px;
+}
+
+.hero-content {
+    display: flex;
+    margin-top: -250px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-title {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 70px;
+    line-height: 112px;
+    margin: 0;
+}
+
+.hero-subtitle {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 32px;
+    max-width: 478px;
+    margin: 0;
+}
+
+.hero-image img {
+    width: 783px;
+    height: auto;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 54px;
+    border-radius: 5px;
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28.8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #d52027;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #b81b21;
+    transform: translateY(-2px);
+}
+
+.btn-large {
+    max-width: 300px;
+}
+
+.btn-secondary {
+    background-color: #d52027;
+    color: #ffffff;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.btn-secondary:hover {
+    background-color: #b81b21;
+}
+
+.btn-dark {
+    background-color: #141024;
+    color: #ffffff;
+    width: 100%;
+    padding: 25px;
+}
+
+.btn-dark:hover {
+    background-color: #000;
+}
+
+/* О школе */
+.about-section {
+    max-width: 1200px;
+    margin: 120px auto 100px;
+}
+
+.about-text {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #141024;
+    font-size: 30px;
+    line-height: 48px;
+    text-align: center;
+}
+
+.highlight {
+    font-weight: 600;
+}
+
+/* Статистика */
+.statistics-section {
+    max-width: 1200px;
+    margin: 0 auto 100px;
+}
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.statistic-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.statistic-number {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #d52027;
+    font-size: 70px;
+    line-height: 112px;
+    margin-bottom: 20px;
+}
+
+.statistic-text {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #141024b2;
+    font-size: 18px;
+    line-height: 28.8px;
+}
+
+/* Преимущества */
+
+.benefits-section .section-title {
+    margin-left: -430px;
+    margin-bottom: 80px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.benefit-card {
+    padding: 40px 20px;
+}
+
+.benefit-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.benefit-title {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #141024;
+    font-size: 24px;
+    line-height: 38.4px;
+    margin: 0;
+}
+
+.benefit-text {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #141024b2;
+    font-size: 18px;
+    line-height: 28.8px;
+    margin-top: 20px;
+}
+
+.info-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s ease;
+}
+
+.info-btn:hover {
+    transform: scale(1.1);
+}
+
+.tooltip {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 8px #1310241a;
+    position: absolute;
+    z-index: 10;
+    margin-top: 10px;
+}
+
+.benefit-card:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Тренеры */
+.trainers-section {
+    max-width: 1200px;
+    margin: 0 auto 100px;
+    padding: 0;
+}
+
+.trainer-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.trainer-photo {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.trainer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.trainer-name {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #141024;
+    font-size: 24px;
+    line-height: 38.4px;
+    margin: 0;
+}
+
+.trainer-position {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #141024b2;
+    font-size: 18px;
+    line-height: 28.8px;
+    margin: 0;
+}
+
+.trainer-link {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #d52027;
+    font-size: 18px;
+    line-height: 28.8px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.trainer-link:hover {
+    color: #b81b21;
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 5px;
+    background-color: #14102414;
+    border-radius: 40px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 72%;
+    height: 100%;
+    background-color: #141024;
+    border-radius: 40px;
+}
+
+.carousel-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.carousel-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+
+.carousel-btn:hover {
+    opacity: 0.7;
+}
+
+/* Цены */
+.pricing-section {
+    max-width: 1200px;
+    margin: 0 auto 100px;
+}
+
+.pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #14102433;
+    border-radius: 20px;
+    padding: 40px;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    background-color: #141024;
+    color: #ffffff;
+    transform: translateY(-10px);
+}
+
+.pricing-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.pricing-card-title {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 48px;
+    margin: 0 0 40px 0;
+}
+
+.pricing-card-price {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 80px;
+    margin: 0 0 20px 0;
+}
+
+.pricing-card-description {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28.8px;
+    margin: 0;
+}
+
+.pricing-card:hover .pricing-card-title,
+.pricing-card:hover .pricing-card-price,
+.pricing-card:hover .pricing-card-description {
+    color: #ffffff;
+}
+
+/* Форма регистрации */
+.registration-section {
+    background-color: #d52027;
+    color: #ffffff;
+    padding: 100px 20px;
+    margin-bottom: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.registration-section::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 159px;
+    background: linear-gradient(0deg, rgba(20, 16, 36, 1) 0%, rgba(20, 16, 36, 1) 100%);
+}
+
+.registration-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.registration-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.registration-title {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 46.8px;
+    margin: 0;
+}
+
+.registration-subtitle {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    margin: 0;
+}
+
+.registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-input {
+    width: 100%;
+    padding: 25px;
+    background-color: #f5f5f5;
+    border: none;
+    border-radius: 5px;
+    font-family: "Jost-Regular", Helvetica;
+    font-size: 18px;
+    color: #282944;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+    box-shadow: 0 0 0 3px rgba(213, 32, 39, 0.3);
+}
+
+.form-input::placeholder {
+    color: #282944b2;
+}
+
+/* Подвал */
+.footer {
+    background: linear-gradient(0deg, rgba(20, 16, 36, 1) 0%, rgba(20, 16, 36, 1) 100%);
+    color: #ffffff;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-logo {
+    font-family: "Jost-Bold", Helvetica;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 48px;
+    margin: 0;
+}
+
+.copyright {
+    font-family: "Jost-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffffb2;
+    font-size: 16px;
+    line-height: 25.6px;
+    margin: 0;
+}
+
+.footer-phone {
+    font-family: "Jost-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 48px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-phone:hover {
+    color: #d52027;
+}
+
+/* Вспомогательные классы */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+    .hero-title {
+        font-size: 60px;
+        line-height: 90px;
+    }
+
+    .statistics-grid,
+    .benefits-grid,
+    .pricing-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trainer-card {
+        flex: 0 0 calc(50% - 20px);
+    }
+
+    .registration-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 36px;
+        line-height: 54px;
+    }
+
+    .section-title {
+        font-size: 28px;
+        line-height: 42px;
+    }
+
+    .statistic-number {
+        font-size: 48px;
+        line-height: 72px;
+    }
+
+    .benefit-title {
+        font-size: 20px;
+        line-height: 32px;
+    }
+}
+
+/* Карусель тренеров */
+.carousel-container {
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    overflow: hidden;
+    position: relative;
+    padding-right: 380px;
+}
+
+.trainers-grid {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+    width: 100%;
+    margin-right: -380px;
+}
+
+.trainer-card {
+    flex: 0 0 360px;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+/* Индикаторы для мобильных */
+.carousel-indicators {
+    display: none;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.carousel-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #14102433;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-indicator.active {
+    background-color: #141024;
+}
+
+/* Прогресс бар для десктопов */
+.progress-fill {
+    transition: width 0.3s ease;
+}
+
+/* Адаптивность для карусели */
+@media (max-width: 1200px) {
+    .trainer-card {
+        flex: 0 0 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .trainer-card {
+        flex: 0 0 100%;
+    }
+
+    .carousel-indicators {
+        display: flex;
+    }
+
+    .carousel-controls {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .progress-bar {
+        order: 2;
+    }
+}
+
+/* Анимация смены слайдов */
+.trainer-card {
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.trainer-card:not([aria-hidden="true"]) {
+    opacity: 1;
+}
